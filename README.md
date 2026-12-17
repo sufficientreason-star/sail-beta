@@ -26,7 +26,7 @@ The beta runs four weeks from 30 December. It's free, and your notes shape what 
 
 ## Send Megan a note
 
-Something odd, missing or lovely? Let Megan know. [Open an issue](https://github.com/sufficientreason-star/sail-beta/issues/new/choose) here, email [hello@sufficient-reason.com](mailto:hello@sufficient-reason.com?subject=Sail%20feedback), or use **Settings › Send Megan a note** in the app. I read every one.
+Something odd, missing or lovely? Let Megan know. [Open an issue](https://github.com/sufficientreason-star/sail-beta/issues/new/choose) here, email [hello@sufficient-reason.com](mailto:hello@sufficient-reason.com?subject=Sail%20feedback), or use **Settings › Send Megan a note** in the app.
 
 ## Privacy
 
