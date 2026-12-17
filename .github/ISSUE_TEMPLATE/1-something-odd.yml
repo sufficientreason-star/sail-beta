@@ -1,0 +1,21 @@
+name: Something odd
+description: Sail did something you didn't expect. Let Megan know.
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      placeholder: I logged 2 hours on Album and the card still says 0.
+    validations: { required: true }
+  - type: textarea
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    attributes:
+      label: Where?
+      options: [Computer browser, Phone browser, Mac app]
+    validations: { required: true }
+  - type: textarea
+    attributes:
+      label: A screenshot, if you have one
+      description: Drag it in here.

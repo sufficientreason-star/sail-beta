@@ -1,0 +1,8 @@
+name: Something lovely
+description: Tell Megan what's working for you. This counts too.
+labels: [kind words]
+body:
+  - type: textarea
+    attributes:
+      label: What do you like?
+    validations: { required: true }

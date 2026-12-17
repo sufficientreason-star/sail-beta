@@ -1,0 +1,12 @@
+name: An idea or something missing
+description: Tell Megan what would make Sail fit your life better.
+labels: [idea]
+body:
+  - type: textarea
+    attributes:
+      label: What would help?
+    validations: { required: true }
+  - type: textarea
+    attributes:
+      label: What are you doing today instead?
+      description: Optional. It helps to know the workaround.
