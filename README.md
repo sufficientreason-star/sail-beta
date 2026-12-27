@@ -2,7 +2,7 @@
 
 **Run your own ship.**
 
-Sail is a calm place to see where your time and energy go when you're running more than one thing at once: client work, a side project, an album, your training, the business itself. All projects are equal. You log what you did, and Sail quietly shows you which ones are moving, which have gone quiet, and whether you're on course.
+Sail is a calm space to see where your time and energy go when you're running more than one thing at once: client work, a side project, an album, your training, the business itself. All projects are equal. You log what you did, and Sail quietly shows you which ones are moving, which have gone quiet, and whether you're on course.
 
 It's for people who rock their own boat: freelancers, solo founders, makers. Not another productivity tracker, just the awareness that comes with freedom.
 
