@@ -31,4 +31,4 @@ Something odd, missing or lovely? Let Megan know. [Open an issue](https://github
 
 ## Privacy
 
-Your entries are saved to your account so they follow you between devices, and nobody else can see them. Export them whenever you like from Settings.
+Your entries are saved to your account so they follow you between devices. Other people using Sail can't see them, and Megan won't look unless you ask her to. Export them whenever you like from Settings.
