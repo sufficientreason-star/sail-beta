@@ -2,33 +2,36 @@
 
 **Run your own ship.**
 
-Sail is a calm space to see where your time and energy go when you're running more than one thing at once: client work, a side project, an album, your training, the business itself. All projects are equal. You log what you did, and Sail quietly shows you how they're moving along.
-
-It's for people who rock their own boat: freelancers, solo founders, makers. Not another productivity tracker, just the awareness that comes with freedom.
-
-I'm Megan, and I made Sail for my own one-person company at [Sufficient Reason](https://sufficient-reason.com). Now I'd love to see if it helps you too.
+For solo venturers who value freedom and autonomy, Sail is a logbook that builds the awareness needed to steer a smooth and balanced journey. Like many people who don't benefit from goal-oriented productivity methods, I designed Sail to help myself build a working lifestyle that aims to affirm rather than aspire, and to celebrate rather than push.
 
 ![Sail on a computer and a phone: this week's hours, a note on what's going well and what's gone quiet, and a card for each project](readme-home.png)
 
+## Why Sail
+
+If you share struggles like these:
+
+1. Constantly opening new projects while putting off old ones. Working on many, but feeling accomplished in none.
+2. Work blindness: not recognizing the work you've actually done, and beating yourself up for not doing enough.
+3. Selling your time cheap to others, and not giving enough care and attention to building your own assets.
+4. Getting paralyzed rather than motivated when goals don't reflect your own definition of success.
+
+…then Sail is structured to help turn your mental space into one that values positive awareness and personal rewards. For example:
+
+1. **All projects are equal.** A paid gig, a new business idea, an instrument to learn, exercise you want to keep up: Sail treats everything you want in your life with the same care.
+2. **You decide what to be mindful of.** Track work hours so you get a worthy pay rate, set a time goal for a new hobby, or simply record what you've done and measure it against nothing. You define what keeps you going.
+3. **Notice, don't chase.** Every log is an affirmation of the time and energy you spent, and every bit of your life is a valuable record.
+4. **See the whole picture.** Summaries and analysis of what you've done, within and across projects, give you an honest overview of how your ship is cruising.
+
+## Who it's for
+
+People who rock their own boat: freelancers, solo founders, makers, and anyone juggling many things on their own terms who wants the awareness that makes that freedom last.
+
 ## Join the beta
 
-**[Set sail at sailsolo.app](https://sailsolo.app)**: enter your name and email, then tap the link or type the code from your email. It works in any browser, on a computer or a phone, and you can add it to your phone's Home Screen like an app.
+Sail is built for the web for now, so its features and design can be tested on any device. **[Try it at sailsolo.app](https://sailsolo.app)** from any browser, on a computer or a phone, and add it to your phone's Home Screen so it works like an app. A Mac app is planned after the beta. Sail is in English and 简体中文: switch in Settings.
 
-The beta runs four weeks from 30 December. It's free, and your notes shape what Sail becomes.
-
-## What you can do
-
-- **Log it in seconds.** Time, money or a plan, for a project or one of its items. That's it.
-- **See every project side by side.** Hours this week and month, what's next, and what's gone quiet.
-- **Keep an eye on what matters to you.** A weekly goal, a time budget, a spending cap or a pay rate, only if you want one.
-- **Milestones on a timeline**, and in your own calendar if you subscribe.
-- **Your data is yours.** Settings › Export backup or Export CSV, any time.
-- **English or 简体中文.** Switch in Settings.
+Your data is yours: use Settings › Export backup or Delete account at any time. Other people using Sail can't see your entries, and Megan won't look unless you ask her to.
 
 ## Send Megan a note
 
-Something odd, missing or lovely? Let Megan know. [Open an issue](https://github.com/sufficientreason-star/sail-beta/issues/new/choose) here, email [hello@sufficient-reason.com](mailto:hello@sufficient-reason.com?subject=Sail%20feedback), or use **Settings › Send Megan a note** in the app.
-
-## Privacy
-
-Your entries are saved to your account so they follow you between devices. Other people using Sail can't see them, and Megan won't look unless you ask her to. Export them whenever you like from Settings, or delete your account and everything in it.
+Anything odd, missing or lovely? Megan would love to know. [Open an issue](https://github.com/sufficientreason-star/sail-beta/issues/new/choose) here, email [hello@sufficient-reason.com](mailto:hello@sufficient-reason.com?subject=Sail%20feedback), or use **Settings › Send Megan a note** in the app.
