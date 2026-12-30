@@ -24,6 +24,8 @@ If you share struggles like these:
 
 ![A month in Analytics: hours, active days, effective rate and money, hours by week, where time went, the last 12 months and a calendar of the month](analytics.png)
 
+![A project page: weekly goal, hours this week and all time, and milestones and finished steps along the wave](project.png)
+
 ![A project's analytics: every day as a dot, hours by item, hours by week against the goal, and your weekdays](project-analytics.png)
 
 ## Who it's for
