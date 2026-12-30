@@ -36,7 +36,7 @@ People who rock their own boat: freelancers, solo founders, makers, and anyone j
 
 Sail is built for the web for now, so its features and design can be tested on any device. **[Try it at sailsolo.app](https://sailsolo.app)** from any browser, on a computer or a phone, and add it to your phone's Home Screen so it works like an app. A Mac app is planned after the beta. Sail is in English and 简体中文: switch in Settings.
 
-Your data is yours: use Settings › Export backup or Delete account at any time. Other people using Sail can't see your entries, and Megan won't look unless you ask her to. Sail emails you a morning note and a Friday summary made from your logs. They're sent through Resend, which keeps a copy for up to 30 days. You can turn them off any time.
+Your data is yours: use Settings › Export backup or Delete account at any time. Other people using Sail can't see your entries, and Megan won't look unless you ask her to. Sail emails you a morning note and a Friday summary made from your logs. They're sent through Resend, which keeps a copy for up to 30 days. You can turn them off any time. If you don't see Sail's emails, check your Junk folder and mark them Not junk.
 
 ## Send Megan a note
 
