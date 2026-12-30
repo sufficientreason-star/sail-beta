@@ -4,7 +4,7 @@
 
 For solo venturers who value freedom and autonomy, Sail is a logbook that builds the awareness needed to steer a smooth and balanced journey. Like many people who don't benefit from goal-oriented productivity methods, I designed Sail to help myself build a working lifestyle that aims to affirm rather than aspire, and to celebrate rather than push.
 
-![Sail on a computer and a phone: this week's hours, a note on what's going well and what's gone quiet, and a card for each project](readme-home.png)
+![Sail's home: this week's hours, a note on what's going well and what's worth noticing, and a card for each project](readme-home.png)
 
 ## Why Sail
 
@@ -21,6 +21,10 @@ If you share struggles like these:
 2. **You decide what to be mindful of.** Track work hours so you get a worthy pay rate, set a time goal for a new hobby, or simply record what you've done and measure it against nothing. You define what keeps you going.
 3. **Notice, don't chase.** Every log is an affirmation of the time and energy you spent, and every bit of your life is a valuable record.
 4. **See the whole picture.** Summaries and analysis of what you've done, within and across projects, give you an honest overview of how your ship is cruising.
+
+![A month in Analytics: hours, active days, effective rate and money, hours by week, where time went, the last 12 months and a calendar of the month](analytics.png)
+
+![A project's analytics: every day as a dot, hours by item, hours by week against the goal, and your weekdays](project-analytics.png)
 
 ## Who it's for
 
